@@ -27,7 +27,7 @@ function solicitarNumero() {
 }
 
 function mayorOMenor () {
-    if (numeroAleatorio < numeroUsuario) {
+    if (numeroAleatorio <= numeroUsuario) {
         alert(`El numero ingresado es mayor que el numero secreto, intentalo de nuevo.`);
     } else{
         alert(`El numero ingresado es menor que el numero secreto, intentalo de nuevo.`);

@@ -1,4 +1,5 @@
-console.log("_________________Dia 1__________________________________________");
+let solucion = document.getElementById("solucion");
+
 let numeroUn = 1;
 let stringUn = '1';
 
@@ -8,22 +9,39 @@ let stringTreinta = '30';
 let numeroDiez = 10;
 let stringDiez = '10';
 
+let respuestaUno = "";
+let respuestaDiez = "";
+let respuestaTreinta = "";
+
+
 if(numeroUn == stringUn){
-    console.log("Las variables numeroUn y stringUn tienen un mismo valor, pero tipos diferentes.");
+    respuestaUno = "Las variables numeroUno y stringUno tienen un mismo valor, pero tipos diferentes.";
 } else {
-     console.log('Las variables numeroUn y stringUn no tienen el mismo valor.')
+    respuestaUno = 'Las variables numeroUno y stringUno no tienen el mismo valor.';
 }
 
-if (numeroTreinta == stringTreinta) {
-  console.log('Las variables numeroTreinta y stringTreinta tienen el mismo valor y el mismo tipo')
+if (numeroTreinta === stringTreinta) {
+  respuestaTreinta = 'Las variables numeroTreinta y stringTreinta tienen el mismo valor y el mismo tipo.';
 } else {
-  console.log('Las variables numeroTreinta y stringTreinta no tienen el mismo tipo')
+  respuestaTreinta = 'Las variables numeroTreinta y stringTreinta tienen el mismo valor pero no el mismo tipo.';
 }
 
 if (numeroDiez == stringDiez) {
-  console.log('Las variables numeroDiez y stringDiez tienen el mismo valor, pero tipos diferentes')
+  respuestaDiez = 'Las variables numeroDiez y stringDiez tienen el mismo valor, pero tipos diferentes.';
 } else {
-  console.log('Las variables numeroDiez y stringDiez no tienen el mismo valor')
+  respuestaDiez = 'Las variables numeroDiez y stringDiez no tienen el mismo valor.';
 }
 
-console.log();
+function dia1(){
+  solucion.innerHTML = " ";
+  solucion.innerHTML = `
+    <h3 class="contenido__respuesta">Dia 1</h3><br>
+    Teniendo como principio el tipo de valor "int" y "string" podemos afirmar que las siguientes columnas contienen valores distintos a pesar de tener datos similares: <br><br>  
+    numeroUno = 1 |-/ stringUno = "1" <br> 
+    ${respuestaUno}<br><br>
+    numeroTreinta = 30 |-/ stringTreinta = '30' <br>
+    ${respuestaTreinta}<br><br>
+    numeroDiez = 10 |-/ stringDiez = '10' <br>
+    ${respuestaDiez}<br>
+  `; 
+}

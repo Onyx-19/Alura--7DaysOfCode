@@ -1,8 +1,18 @@
-function dia4(){
+solucion = document.getElementById("solucion");
 
+function dia4(){
+    solucion.innerHTML = `
+        <h3 class="contenido__respuesta">Dia 4</h3><br>
+        <button class="Contenido__iniciar" id="iniciar"> Iniciar </button>
+    `;
+
+    let proceso = document.getElementById("iniciar");
+    proceso.addEventListener("click", iniciarDia4);
+}
+
+function iniciarDia4(){
     const numeroAleatorio = Math.floor(Math.random() * 10) + 1;
     const intentosMaximos = 3;
-    console.log("numero secreto " + numeroAleatorio);
     
     solicitarNumero();  
     let intentos = 0;
@@ -10,17 +20,22 @@ function dia4(){
     while(intentos < intentosMaximos){
         intentos ++;
         if (numeroAleatorio == numeroUsuario){
-            alert(`Felicidades, acertaste el numero en ${intentos} intentos!!!`);
+            if (intentos > 1){
+                solucion.innerHTML = `
+                    <p class="contenido__respuesta">
+                        Felicidades, acertaste el numero secreto en ${intentos} intentos!!!
+                    </p>
+                `
+            } else{
+                solucion.innerHTML = `
+                    <p class="contenido__respuesta">
+                        Felicidades, acertaste el numero secreto en ${intentos} intento!!!
+                    </p>
+                `
+            }
             break;
-            // intentos += intentosMaximos;
         } else {
             mayorOMenor ();
-            
-            if (intentos >= intentosMaximos ) {
-                alert (`Game over, el numero era ${numeroAleatorio}. Has consumidos los ${intentos} intentos.`)
-            } else {
-                solicitarNumero();
-            }
         }
     }
     
@@ -29,10 +44,20 @@ function dia4(){
     }
     
     function mayorOMenor () {
-        if (numeroAleatorio <= numeroUsuario) {
-            alert(`El numero ingresado es mayor que el numero secreto, intentalo de nuevo.`);
-        } else{
-            alert(`El numero ingresado es menor que el numero secreto, intentalo de nuevo.`);
+        if (intentos < intentosMaximos){
+            if (numeroAleatorio <= numeroUsuario) {
+                alert(`El numero ingresado es mayor que el numero secreto, intentalo de nuevo.`);
+                solicitarNumero();
+            } else{
+                alert(`El numero ingresado es menor que el numero secreto, intentalo de nuevo.`);
+                solicitarNumero();
+            }
+        } else {
+            solucion.innerHTML = `
+                <p class="contenido__respuesta">
+                    Game over, el numero secreto era ${numeroAleatorio}. Has consumidos los ${intentos} intentos.
+                </p>
+            `
         }
     }
 }

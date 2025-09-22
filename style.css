@@ -59,8 +59,8 @@ body{
     color: var(--color-terciario);
 }
 .contenido__respuesta{
-    /* color: red; */
     text-decoration: underline;
+    color: #D2C1B6;
 }
 
 
@@ -68,4 +68,10 @@ body{
 .footer{
     text-align: center;
     padding: 2%;
+}
+
+.respuesta_resaltada{
+    color: #33A1E0;
+    /* color: #D2C1B6; */
+    /* color: rgba(255, 255, 255, 0.178); */
 }

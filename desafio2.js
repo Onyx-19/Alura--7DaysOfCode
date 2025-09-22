@@ -1,8 +1,9 @@
-// solucion = document.getElementById("solucion");
+solucion = document.getElementById("solucion");
 let respuesta;
 
 function dia2(){
     solucion.innerHTML = `
+        <h3 class="contenido__respuesta">Dia 2</h3><br>
         <button class="Contenido__iniciar" id="iniciar"> Iniciar </button>
     `; 
     let proceso = document.getElementById("iniciar");

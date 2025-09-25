@@ -46,19 +46,23 @@ body{
 .contenido{
     margin: 1.5rem;
     padding: 1%;
-    height: 38rem;
+    /* height: 38rem; */
+
+
+
     text-align: center;
     border:  solid 2px var(--color-secundario);
     border-radius: 15px;
 }
 .contenido__texto{
-    margin: 3% 0% 5%;
+    margin: 3% 0%;
 }
 .contenido__resaltado{
     font-weight: bolder;
     color: var(--color-terciario);
 }
 .contenido__respuesta{
+    /* Resalta en que desafio se encuentra el usuario.*/
     text-decoration: underline;
     color: #D2C1B6;
 }
@@ -69,14 +73,68 @@ body{
     text-align: center;
     padding: 2%;
 }
-
 .respuesta_resaltada{
+    /* Desafio5_6, resalta el contenido de la respuesta en comparacion del resto de texto. */
     color: #33A1E0;
-    /* color: #D2C1B6; */
-    /* color: rgba(255, 255, 255, 0.178); */
 }
 .lista__compras{
     text-align: left;
     padding: 2%;
-    color: #33A1E0;
+}
+
+
+
+.calculadora__container {
+    width: 50%;
+    margin: 0 25%;
+    background-color: var(--color-secundario);
+    border: solid 2px var(--color-cuaternario);
+    border-radius: 15px;
+}
+.calculadora__subcontenedor, .calculadora__subcontenedor__alt{
+    width: 95%;
+    height: 5rem;
+    margin: 0 2.5%;
+    display: flex;
+    justify-content: center;
+}
+.input{
+    margin: 2% 1% 0% 1%;
+}
+.pantalla, .preview{
+    width: 95%;
+    margin: 0% 0 0 0 ;
+    padding: 1%;
+    color: white;
+    background-color: var(--color-terciario);
+    font-family: var(--font-family);
+    text-align: right;
+    font-size: xx-large;
+    border: none;
+    border: solid 2px var(--color-cuaternario);
+    border-top: none;
+    border-radius: 0 0 15px 15px;
+}
+.preview{
+    color: gray;
+    font-size: large;
+    border: solid 2px var(--color-cuaternario);
+    border-radius: 15px 15px 0 0;
+    border-bottom: none;
+}
+.calculadora__btn, .calculadora__btn__alt{
+    width: 20%;
+    margin: 0.5rem 1rem;
+    color: white;
+    background-color: var(--color-cuaternario);
+    text-align: center;
+    font-family: var(--font-family);
+    border: solid 2px var(--color-terciario);
+    border-radius: 15px;
+}
+.calculadora__btn:hover, .calculadora__btn__alt:hover{
+    background-color: var(--color-terciario);
+}
+.calculadora__btn__alt{
+    width: 45%;
 }

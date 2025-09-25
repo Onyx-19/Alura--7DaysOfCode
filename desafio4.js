@@ -22,12 +22,14 @@ function iniciarDia4(){
         if (numeroAleatorio == numeroUsuario){
             if (intentos > 1){
                 solucion.innerHTML = `
+                    <h3 class="contenido__respuesta">Dia 4</h3><br>
                     <p class="contenido__respuesta">
                         Felicidades, acertaste el numero secreto en ${intentos} intentos!!!
                     </p>
                 `
             } else{
                 solucion.innerHTML = `
+                    <h3 class="contenido__respuesta">Dia 4</h3><br>
                     <p class="contenido__respuesta">
                         Felicidades, acertaste el numero secreto en ${intentos} intento!!!
                     </p>

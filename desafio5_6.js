@@ -63,22 +63,18 @@ function iniciarDia5_6() {
                     frutas.splice(frutas.indexOf(comida) -1);
                     alert(`El articulo ${comida} ha sido eliminado`);
                     conceptos --;
-
                 } else if (lacteos.indexOf(comida) != -1 ){
                     lacteos.splice(lacteos.indexOf(comida) -1);
                     alert(`El articulo ${comida} ha sido eliminado`);
                     conceptos --;
-
                 } else if (dulces.indexOf(comida) != -1 ){
                     dulces.splice(dulces.indexOf(comida) -1);
                     alert(`El articulo ${comida} ha sido eliminado`);
                     conceptos --;
-
                 } else if (congelados.indexOf(comida) != -1 ){
                     congelados.splice(congelados.indexOf(comida) -1);
                     alert(`El articulo ${comida} ha sido eliminado`);
                     conceptos --;
-
                 } else if (otro.indexOf(comida) != -1 ){
                     otro.splice(otro.indexOf(comida) -1);
                     alert(`El articulo ${comida} ha sido eliminado`);
@@ -93,6 +89,7 @@ function iniciarDia5_6() {
 
     if(conceptos == 0){
         solucion.innerHTML = `
+        <h3 class="contenido__respuesta">Dia 5 y 6</h3><br>
         <p class="respuesta_resaltada">
             No se han añadido articulos.
         </p>   
@@ -115,6 +112,7 @@ function iniciarDia5_6() {
 
     function listarArticulos() {
         solucion. innerHTML = `
+            <h3 class="contenido__respuesta">Dia 5 y 6</h3><br>
             <p class="lista__compras">
                 Lista de compras:<br><br>
                 Frutas:<br> ${frutas}.<br><br>

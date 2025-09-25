@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 :root{
-
     --color-primario: #0A2647;
     --color-secundario: #144272;
     --color-terciario: #205295;
@@ -46,10 +45,6 @@ body{
 .contenido{
     margin: 1.5rem;
     padding: 1%;
-    /* height: 38rem; */
-
-
-
     text-align: center;
     border:  solid 2px var(--color-secundario);
     border-radius: 15px;
@@ -65,21 +60,6 @@ body{
     /* Resalta en que desafio se encuentra el usuario.*/
     text-decoration: underline;
     color: #D2C1B6;
-}
-
-
-
-.footer{
-    text-align: center;
-    padding: 2%;
-}
-.respuesta_resaltada{
-    /* Desafio5_6, resalta el contenido de la respuesta en comparacion del resto de texto. */
-    color: #33A1E0;
-}
-.lista__compras{
-    text-align: left;
-    padding: 2%;
 }
 
 
@@ -137,4 +117,19 @@ body{
 }
 .calculadora__btn__alt{
     width: 45%;
+}
+
+
+
+.footer{
+    text-align: center;
+    padding: 2%;
+}
+.respuesta_resaltada{
+    /* Desafio5_6, resalta el contenido de la respuesta en comparacion del resto de texto. */
+    color: #33A1E0;
+}
+.lista__compras{
+    text-align: left;
+    padding: 2%;
 }

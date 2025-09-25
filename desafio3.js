@@ -66,13 +66,12 @@ function iniciarDia3(){
     }
 
     solucion.innerHTML = `
-    <h3 class="contenido__respuesta">Dia 3</h3><br>
-
-    <p>
-        Veo con alegria que has trazado tu camino iniciando tus estudios en <span class="respuesta_resaltada">${area}</span>, aprender logica a traves de <span class="respuesta_resaltada">${alternativa}</span> es un gran paso ya que te permite conocer los fundamentos de tu campo y al convertirte en <span class="respuesta_resaltada">${camino}</span> llegaran a tu vida grandes oportunidades laborales.<br><br> <span class="respuesta_resaltada">${respuesta}</span><br><br>
-        ${textoAdicional}
-        Buena suerte en tu camino.
-    </p>
+        <h3 class="contenido__respuesta">Dia 3</h3><br>
+        <p>
+            Veo con alegria que has trazado tu camino iniciando tus estudios en <span class="respuesta_resaltada">${area}</span>, aprender logica a traves de <span class="respuesta_resaltada">${alternativa}</span> es un gran paso ya que te permite conocer los fundamentos de tu campo y al convertirte en <span class="respuesta_resaltada">${camino}</span> llegaran a tu vida grandes oportunidades laborales.<br><br> <span class="respuesta_resaltada">${respuesta}</span><br><br>
+            ${textoAdicional}
+            Buena suerte en tu camino.
+        </p>
     `
     function eleccion() {
         camino = prompt(`Que buena eleccion, te gustaria continuar especializandote en ${area} (1) o preferirias dominar ambas areas y ser Full stack (2).`);
